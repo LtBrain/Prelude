@@ -421,7 +421,7 @@
         "uuid": "35188356-85a2-4e60-94e8-7687e84b6ee8"
       }
     ],
-    "used_designators": "U5-8,C39-45,#PWR31,#PWR39-48,R10",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -440,6 +440,10 @@
     [
       "4d51bcf3-2366-41d6-abe5-c3f5ef7fb027",
       "Motion"
+    ],
+    [
+      "1974e50c-7bff-4f58-b9a7-082d889dde70",
+      "Haptics"
     ]
   ],
   "text_variables": {},
