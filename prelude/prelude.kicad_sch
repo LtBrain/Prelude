@@ -8,8 +8,28 @@
 		(title "Prelude Wristband Monitoring System")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 180.34 52.07) (xy 180.34 159.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb82b08-1c0d-4e47-b334-53a69786aa83")
+	)
+	(wire
+		(pts
+			(xy 177.8 52.07) (xy 177.8 159.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0869b33-9577-4f7d-8e82-580d70a49b3d")
+	)
 	(sheet
-		(at 190.5 88.265)
+		(at 188.595 90.17)
 		(size 25.4 31.115)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25,7 +45,7 @@
 		)
 		(uuid "1974e50c-7bff-4f58-b9a7-082d889dde70")
 		(property "Sheetname" "Haptics"
-			(at 190.5 87.5534 0)
+			(at 188.595 89.4584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36,7 +56,7 @@
 			)
 		)
 		(property "Sheetfile" "haptics.kicad_sch"
-			(at 190.5 119.9646 0)
+			(at 188.595 121.8696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -55,7 +75,7 @@
 		)
 	)
 	(sheet
-		(at 190.5 50.165)
+		(at 188.595 52.07)
 		(size 25.4 31.115)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -71,7 +91,7 @@
 		)
 		(uuid "4d51bcf3-2366-41d6-abe5-c3f5ef7fb027")
 		(property "Sheetname" "Motion"
-			(at 190.5 49.4534 0)
+			(at 188.595 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -82,7 +102,7 @@
 			)
 		)
 		(property "Sheetfile" "motion.kicad_sch"
-			(at 190.5 81.8646 0)
+			(at 188.595 83.7696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -90,6 +110,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LSM6_INT1" output
+			(at 188.595 71.755 180)
+			(uuid "081a2623-2377-4561-97c9-1d312a9f3c3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LSM6_INT2" output
+			(at 188.595 74.295 180)
+			(uuid "ed8cb985-f454-4919-9ad9-964f80b118f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LSM6_SA0" output
+			(at 188.595 66.04 180)
+			(uuid "240e88af-8683-4929-9450-18c3e89ba0af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LSM6_SCL" input
+			(at 188.595 60.96 180)
+			(uuid "158e64d8-fba9-4079-8591-0fc65c7bdee2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LSM6_SDA" input
+			(at 188.595 63.5 180)
+			(uuid "7f5d24de-1d8e-4cbb-ad4d-9337f742163d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -101,8 +171,8 @@
 		)
 	)
 	(sheet
-		(at 120.65 50.165)
-		(size 50.8 112.395)
+		(at 118.745 52.07)
+		(size 50.8 107.315)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -117,7 +187,7 @@
 		)
 		(uuid "d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a")
 		(property "Sheetname" "Processor"
-			(at 120.65 49.4534 0)
+			(at 118.745 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -128,7 +198,7 @@
 			)
 		)
 		(property "Sheetfile" "processor.kicad_sch"
-			(at 120.65 163.1446 0)
+			(at 118.745 159.9696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -142,6 +212,52 @@
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 188.595 128.27)
+		(size 25.4 31.115)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "e9306a71-1e91-40df-9617-85eb900355cf")
+		(property "Sheetname" "BLE"
+			(at 188.595 127.5584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bluetooth.kicad_sch"
+			(at 188.595 159.9696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prelude"
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b"
+					(page "6")
 				)
 			)
 		)

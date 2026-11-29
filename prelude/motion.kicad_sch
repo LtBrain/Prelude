@@ -1252,6 +1252,132 @@
 		)
 		(uuid "f16bed07-8315-41ae-a798-3937b5d97828")
 	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 17.145)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54)
+		(uuid "4662b795-b215-4b5d-9faa-3ffe44d34945")
+		(cells
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 107.95 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e25b26c4-0798-4c30-a6a1-7f1d1846a6c7")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 110.49 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8aae9dcb-fd13-45da-b0d8-601c7200db46")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 113.03 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5b6d6bc1-d26d-458b-8d2b-788464a731d0")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 115.57 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "69db15b7-c29c-475c-b086-9e7c485f8780")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 118.11 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ec6f1ee5-6469-4312-a4d2-9f481bcb9cb3")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 168.275 120.65 0)
+				(size 17.145 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c47ca99e-426e-4e0a-91d6-489627a5e337")
+			)
+		)
+	)
 	(hierarchical_label "LSM6_SA0"
 		(shape output)
 		(at 116.84 98.425 180)

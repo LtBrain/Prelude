@@ -421,7 +421,7 @@
         "uuid": "35188356-85a2-4e60-94e8-7687e84b6ee8"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR53-55,#PWR60-62,C7-9,J4,U8,U10",
     "variants": []
   },
   "sheets": [
@@ -444,6 +444,10 @@
     [
       "1974e50c-7bff-4f58-b9a7-082d889dde70",
       "Haptics"
+    ],
+    [
+      "e9306a71-1e91-40df-9617-85eb900355cf",
+      "BLE"
     ]
   ],
   "text_variables": {},

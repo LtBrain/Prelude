@@ -1230,12 +1230,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "92adaa06-4d1f-4d9d-bcfb-12c0573c8023")
+			(uuid "41a3c569-f79a-46f9-9b09-a24d7f90e46d")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR052")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -1308,15 +1312,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "7469ad46-58ea-404c-b101-9fcce5283157")
+			(uuid "0a1d7cc2-b627-4a59-b058-6acba18c1f37")
 		)
 		(pin "2"
-			(uuid "66bd0f1a-2f98-4e60-92e7-0874e771f193")
+			(uuid "9d34208f-f183-4359-a795-c01458d239e0")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "C5")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -1390,39 +1398,43 @@
 			)
 		)
 		(pin "9"
-			(uuid "88a139b2-a94a-4979-9e01-c3b7f1d7b50c")
+			(uuid "45cf5ea0-607e-4ba3-8575-657f0ed6a655")
 		)
 		(pin "5"
-			(uuid "8d2366e1-4457-41a2-a9cc-d7b7398f25bb")
+			(uuid "02a9c1fb-bcc9-40ef-939b-0653bb383a4e")
 		)
 		(pin "4"
-			(uuid "99421df8-e8a5-4ca9-981f-09ffc62b9d0f")
+			(uuid "1234ea3f-a43c-41e6-b48c-a36072745556")
 		)
 		(pin "2"
-			(uuid "2a5c4d5b-0a6a-4dc8-a309-92cd62a72df1")
+			(uuid "5dbee000-5443-4fc6-b101-accf9528d6bf")
 		)
 		(pin "10"
-			(uuid "def007f0-3c5c-4425-9f4a-395adb86570b")
+			(uuid "772a2b6e-2ec1-4818-a05a-f58a7118a929")
 		)
 		(pin "6"
-			(uuid "a07e149a-f274-4bcd-9b4f-cb50806e8c4f")
+			(uuid "7812d5d0-6c6c-4d71-b186-6e7fa2865d4b")
 		)
 		(pin "3"
-			(uuid "a514153d-c894-4569-9693-88213417ad2f")
+			(uuid "acaeb7e8-69c9-4f11-9a2b-100ebf7bde23")
 		)
 		(pin "1"
-			(uuid "0ea9c00c-cff5-45fc-8bff-7c4b0363fd79")
+			(uuid "ab08019f-ea52-4fd0-881b-7aba8b0009c8")
 		)
 		(pin "7"
-			(uuid "53f98dc9-b173-4d13-90eb-0e587f697796")
+			(uuid "d6beb4b9-d98f-47b2-9c8a-08da6368e84c")
 		)
 		(pin "8"
-			(uuid "3929f56b-7cfb-4eda-b6cc-cf6c7b2536e9")
+			(uuid "d004d2c1-a52e-4bec-a183-0af4e0c24e6a")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "U9")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -1495,12 +1507,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca3e911a-5690-455c-bac2-f8e5758d9cf7")
+			(uuid "b36359c5-e080-4101-94f4-ee6c0252b82d")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR058")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -1573,12 +1589,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "f93a706d-547d-4e9e-9085-44eaafc04728")
+			(uuid "dd80db32-e0f8-4e4d-b474-0a66c2d7dfd4")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR050")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -1651,12 +1671,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b4e00cb-d2d9-4dd9-9eed-708361cef559")
+			(uuid "be1a2857-71f6-4107-9af7-2c575d93c79d")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR051")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -1729,12 +1753,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "b358202b-a262-4547-839b-3402fe660d16")
+			(uuid "f357d20c-cecd-401c-832d-eb228e002c7f")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR057")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -1807,15 +1835,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "da3cbc4d-692b-4627-b9fc-75a784663212")
+			(uuid "893bc137-8c5d-489d-bf03-5c2bffb89794")
 		)
 		(pin "2"
-			(uuid "d7b79c75-c4a5-4886-b4e9-c954ca054d87")
+			(uuid "0b06da25-f2fb-487e-86c5-8db500eb5305")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "C6")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -1888,12 +1920,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8d5349c-9382-4de3-bad0-6782d1b52b1e")
+			(uuid "db20ace3-3d8f-4cf2-8a66-8d8126f50f52")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "#PWR059")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -1964,15 +2000,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "027e4dde-e952-455f-b066-b4094fe85e91")
+			(uuid "39338cda-3841-4295-a0c8-4bf31b71d5d4")
 		)
 		(pin "2"
-			(uuid "0ff30e2b-7527-4d00-aaf9-af34cc3f77a9")
+			(uuid "dd0927f4-6a91-4bbc-aca8-587628ee9122")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "J2")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2045,15 +2085,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "a90b5b92-e778-4b9f-b18c-8b3f7c127e57")
+			(uuid "74ef6441-a6ab-436a-872f-933465140378")
 		)
 		(pin "2"
-			(uuid "a81608a8-35ed-468c-933f-462102c5cedc")
+			(uuid "8badf6ac-a125-4f38-bc04-19e59ce56fe0")
 		)
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/1974e50c-7bff-4f58-b9a7-082d889dde70"
 					(reference "C3")
+					(unit 1)
+				)
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
+					(reference "C8")
 					(unit 1)
 				)
 			)
