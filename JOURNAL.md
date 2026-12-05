@@ -3,7 +3,7 @@ title: "Prelude"
 github: "https://github.com/LtBrain/Prelude"
 description: "A lightweight and low-power postpartum patient monitoring wristband designed to operate in rural regions. This project aims to enter the Conrad Challenge as a way to cheaply provide maternal healthcare to underrepresented communities. "
 created_at: "2026-11-29"
-total_time: "8h"
+total_time: "12h"
 ---
 
 # November 29, 2026: Ok so what are we doing?
@@ -43,3 +43,22 @@ Something like the NPM1300 will probably replace all of this.
 Anyways, that's pretty much what we are starting with. I'm going to try speedrunning this board in around 1 1/2 weeks so I can get it into production ASAP with JLCPCB.
 
 **Total time spent: 8h**
+
+# November 30, 2026: New Power System
+<!-- fabricate:entry 4278 -->
+
+Alright, remember how I said the power path chipset was kinda bad in terms of cost, area and performance? Well we don't have to worry about that anymore as we are switching to the nPM1300. The nPM1300 is a really cool chip will 2 buck converters, a battery charger, fuel gauge and 2 software controllable LDOs. This means that we can provide some high efficiency drop down from the battery itself for 1V8 and 3V3 rails. There are also abilities to provide very quiet LDO outputs for the AFEs. 
+  
+This will all occur over I2C comms, and also provides me the ability to "load-switch" a lot of devices or dynamically address their power output to save battery life. 
+
+Here's the schematic that I drew up to use this chip: 
+
+![](https://fabricate.hackclub-assets.com/d25c54e75059852e7e6547e55d4cba0eb4e34aa29bb16ec509775f7ce67b3a6b/image-png/image.png)
+
+My 1V8 is being used for VDDIO and all the rest of the chips besides the NRF9151, and the 3.3V rail will be useful for powering my biosensor LEDs which allows me to only supply them the voltage that I need for the diodes to actually work. My NRF9151 will be powered off of VSYS which is effectively battery passthrough. This allows me to shove as much power as possible through there without a higher current spike during TX. The quiet LDO rails (1V8/VDDA2) and secondary LDO rail provide isolated power for the AFE chips like the MAX86171 and MAX30009, while the 2nd rail provides isolated haptics driver power to isolate inductance. 
+
+This chip is nice because I can directly connect it to the VBUS on the USB interface and just directly pull power from it via something like magnetic pogo pins. This can give me passthrough power as well as those regulated 200 mA channels and quiet supplies. 
+
+Also had to make the footprint and symbol for this chip which took up some time, was kind of fun to make all the pins come out of nice looking places for a lined up design.
+
+**Total time spent: 4h**
