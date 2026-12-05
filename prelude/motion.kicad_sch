@@ -8,7 +8,7 @@
 		(title "Motion Detection & Tracking")
 		(date "2026-11-11")
 		(rev "A")
-		(comment 2 "LSM6DSVTR")
+		(comment 2 "MAX86171ENI+T")
 		(comment 3 "PROTOTYPE")
 	)
 	(lib_symbols
@@ -927,6 +927,12 @@
 		(uuid "2a8f882e-9cb3-4c40-8914-19fd813e4abe")
 	)
 	(junction
+		(at 132.715 98.425)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e33c3b5-a7f9-4315-8b51-890b0e6a3311")
+	)
+	(junction
 		(at 130.175 111.125)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -937,6 +943,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e5ca966-e4d1-41f8-94de-56a67ea33b49")
+	)
+	(junction
+		(at 132.715 100.965)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9e61865-e83d-47ae-8854-8ea1639ac833")
 	)
 	(junction
 		(at 132.715 103.505)
@@ -991,6 +1003,16 @@
 			(type default)
 		)
 		(uuid "152310cc-038c-4f5b-8839-50a14c37d098")
+	)
+	(wire
+		(pts
+			(xy 132.715 98.425) (xy 135.89 98.425)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0597ee-c116-4890-a46d-a717ec9a143a")
 	)
 	(wire
 		(pts
@@ -1124,6 +1146,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.715 98.425) (xy 132.715 100.965)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95aba820-bf0a-44e2-908b-e657e417d4c7")
+	)
+	(wire
+		(pts
 			(xy 116.84 111.125) (xy 130.175 111.125)
 		)
 		(stroke
@@ -1204,7 +1236,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 98.425) (xy 135.89 98.425)
+			(xy 116.84 98.425) (xy 132.715 98.425)
 		)
 		(stroke
 			(width 0)

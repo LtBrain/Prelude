@@ -8,7 +8,7 @@
 		(title "System Power Rails + Battery Charging")
 		(date "2026-11-29")
 		(rev "C")
-		(comment 2 "nPM1300")
+		(comment 2 "MAX86171ENI+T")
 		(comment 3 "PROTOTYPE")
 	)
 	(lib_symbols
@@ -2332,10 +2332,22 @@
 		(uuid "0692b6fa-be21-4a03-9eb5-36f46989d3d0")
 	)
 	(junction
+		(at 186.69 125.095)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d841da4-f349-4fac-b4d2-11ef4c233c36")
+	)
+	(junction
 		(at 174.625 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ea1ce0a-36f3-4d51-9362-73d9b728208f")
+	)
+	(junction
+		(at 174.625 132.715)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2166d096-ef74-41d7-86ba-e407a7e8cca9")
 	)
 	(junction
 		(at 163.195 93.345)
@@ -2348,6 +2360,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d8a7439-2978-4642-9475-3cf9bfc7eeab")
+	)
+	(junction
+		(at 186.69 127.635)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a6e346a-0c96-4f3e-8917-1341f4edf1da")
 	)
 	(junction
 		(at 174.625 81.915)
@@ -2372,6 +2390,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6af9a05f-0413-409c-b04c-bf9b6b21b85f")
+	)
+	(junction
+		(at 168.91 93.345)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7079b543-ae54-4fbf-85e9-5c57ac27e791")
 	)
 	(junction
 		(at 182.88 81.915)
@@ -2422,12 +2446,6 @@
 		(uuid "9665c54a-0993-4f22-a3ae-644a23ca3b32")
 	)
 	(junction
-		(at 174.625 132.715)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c6e3e3e-d6b5-47c9-b0ea-5783143e9fb9")
-	)
-	(junction
 		(at 104.775 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2458,16 +2476,10 @@
 		(uuid "bbd2b3b3-255f-400e-a605-2f1755e1bf61")
 	)
 	(junction
-		(at 168.91 93.345)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bce3b5f2-1c2c-4bee-a97b-2a569285d19c")
-	)
-	(junction
 		(at 168.91 108.585)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c09c985b-37ef-4d9b-b63b-bc36ee72612b")
+		(uuid "e13cf73b-dd29-4e61-8dd6-c482464d72b7")
 	)
 	(junction
 		(at 191.135 76.835)
@@ -2564,6 +2576,16 @@
 			(type default)
 		)
 		(uuid "12378a57-0d59-4637-8cf9-6e0c9e327f67")
+	)
+	(wire
+		(pts
+			(xy 186.69 121.92) (xy 186.69 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "163a5616-120c-4b88-bf01-36b4a406d29a")
 	)
 	(wire
 		(pts
@@ -2867,6 +2889,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.325 125.095) (xy 186.69 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68be0c48-45ef-491a-a389-7d6190db94d6")
+	)
+	(wire
+		(pts
 			(xy 168.91 114.935) (xy 168.91 117.475)
 		)
 		(stroke
@@ -2877,7 +2909,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 93.345) (xy 186.69 93.345)
+			(xy 168.91 93.345) (xy 187.325 93.345)
 		)
 		(stroke
 			(width 0)
@@ -3057,6 +3089,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.325 127.635) (xy 186.69 127.635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9331b20a-05fd-461a-96eb-de3ef045fe51")
+	)
+	(wire
+		(pts
 			(xy 163.195 109.22) (xy 163.195 108.585)
 		)
 		(stroke
@@ -3077,7 +3119,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 108.585) (xy 186.69 108.585)
+			(xy 168.91 108.585) (xy 187.325 108.585)
 		)
 		(stroke
 			(width 0)
@@ -3114,6 +3156,16 @@
 			(type default)
 		)
 		(uuid "a487e3d6-78ba-4e0d-bfd8-45c87bb67560")
+	)
+	(wire
+		(pts
+			(xy 186.69 125.095) (xy 186.69 127.635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a85e162a-bb1e-46c4-8125-d0f5f322c520")
 	)
 	(wire
 		(pts
@@ -3998,7 +4050,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V8")
-		(at 186.69 93.345 270)
+		(at 187.325 93.345 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4008,7 +4060,7 @@
 		(dnp no)
 		(uuid "17ead120-5eb2-41f4-b72e-2d3d418c620f")
 		(property "Reference" "#PWR086"
-			(at 182.88 93.345 0)
+			(at 183.515 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,7 +4071,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 192.405 93.345 90)
+			(at 193.04 93.345 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4031,7 +4083,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 93.345 0)
+			(at 187.325 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4042,7 +4094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 93.345 0)
+			(at 187.325 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,7 +4105,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 186.69 93.345 0)
+			(at 187.325 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +4289,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 186.69 127.635 270)
+		(at 187.325 127.635 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4247,7 +4299,7 @@
 		(dnp no)
 		(uuid "3bb280e5-1781-480f-9ab2-560e72bbca45")
 		(property "Reference" "#PWR092"
-			(at 182.88 127.635 0)
+			(at 183.515 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +4310,7 @@
 			)
 		)
 		(property "Value" "VINLDO2"
-			(at 194.31 127.635 90)
+			(at 194.945 127.635 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4270,7 +4322,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 127.635 0)
+			(at 187.325 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4333,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 127.635 0)
+			(at 187.325 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4344,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 186.69 127.635 0)
+			(at 187.325 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4465,6 +4517,85 @@
 			(project "prelude"
 				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
 					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V8")
+		(at 186.69 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4379b2b1-46df-43ac-bc4f-0583f6940040")
+		(property "Reference" "#PWR0104"
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 186.69 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V8\""
+			(at 186.69 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b48467e-3dd0-499d-b38d-c2d31187be69")
+		)
+		(instances
+			(project "prelude"
+				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -6352,7 +6483,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 186.69 108.585 270)
+		(at 187.325 108.585 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6362,7 +6493,7 @@
 		(dnp no)
 		(uuid "c9b2a036-28d6-416a-a5dc-478442acf05c")
 		(property "Reference" "#PWR087"
-			(at 182.88 108.585 0)
+			(at 183.515 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6373,7 +6504,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 192.405 108.585 90)
+			(at 193.04 108.585 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6385,7 +6516,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 108.585 0)
+			(at 187.325 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6396,7 +6527,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 108.585 0)
+			(at 187.325 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6538,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 186.69 108.585 0)
+			(at 187.325 108.585 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7101,7 +7232,7 @@
 			)
 		)
 		(property "Value" "VOUTLDO1"
-			(at 198.755 135.255 90)
+			(at 199.39 135.255 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7317,7 +7448,7 @@
 	)
 	(symbol
 		(lib_id "power:VDDA")
-		(at 186.69 125.095 270)
+		(at 187.325 125.095 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7327,7 +7458,7 @@
 		(dnp no)
 		(uuid "de6f4a38-3cf8-4348-936e-2a86a7513cd4")
 		(property "Reference" "#PWR091"
-			(at 182.88 125.095 0)
+			(at 183.515 125.095 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7337,8 +7468,8 @@
 				)
 			)
 		)
-		(property "Value" "VDDA"
-			(at 193.04 125.095 90)
+		(property "Value" "VINLDO1"
+			(at 194.945 125.095 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7350,7 +7481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 125.095 0)
+			(at 187.325 125.095 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,7 +7492,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 125.095 0)
+			(at 187.325 125.095 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7503,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 186.69 125.095 0)
+			(at 187.325 125.095 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7466,6 +7597,85 @@
 			(project "prelude"
 				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
 					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDDA")
+		(at 174.625 132.715 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e67b2da4-8069-43a3-a93b-45cb9b2e0a16")
+		(property "Reference" "#PWR094"
+			(at 170.815 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDDA"
+			(at 180.975 132.715 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 174.625 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 174.625 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDDA\""
+			(at 174.625 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dbb51e8-7304-4124-ad90-0b51912a6746")
+		)
+		(instances
+			(project "prelude"
+				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -7640,85 +7850,6 @@
 			(project "prelude"
 				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDDA")
-		(at 174.625 132.715 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fb595cc9-1d7d-4140-a830-7648efddeb7d")
-		(property "Reference" "#PWR094"
-			(at 170.815 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VOUTLDO1"
-			(at 182.245 132.715 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 174.625 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 174.625 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 174.625 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89ecfb13-002f-4d74-b3c3-77499dc432ec")
-		)
-		(instances
-			(project "prelude"
-				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
-					(reference "#PWR094")
 					(unit 1)
 				)
 			)

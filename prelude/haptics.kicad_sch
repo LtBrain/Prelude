@@ -8,7 +8,7 @@
 		(title "Motion Detection & Tracking")
 		(date "2026-11-11")
 		(rev "A")
-		(comment 2 "LSM6DSVTR")
+		(comment 2 "MAX86171ENI+T")
 		(comment 3 "PROTOTYPE")
 	)
 	(lib_symbols

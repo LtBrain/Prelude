@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MAX86171") (type "KiCad") (uri "${KIPRJMOD}/MAX86171.pretty") (options "") (descr ""))
+)
