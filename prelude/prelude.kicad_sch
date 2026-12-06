@@ -172,6 +172,52 @@
 		)
 	)
 	(sheet
+		(at 74.295 90.17)
+		(size 25.4 31.115)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "71bbfac8-c558-479c-a5e2-ac3b4317cfd1")
+		(property "Sheetname" "Optoelectrical AFE"
+			(at 74.295 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "biosensing.kicad_sch"
+			(at 74.295 121.8696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prelude"
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 74.295 52.07)
 		(size 25.4 31.115)
 		(exclude_from_sim no)
