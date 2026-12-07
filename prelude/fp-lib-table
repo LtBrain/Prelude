@@ -2,4 +2,6 @@
 	(version 7)
 	(lib (name "MAX86171") (type "KiCad") (uri "${KIPRJMOD}/MAX86171.pretty") (options "") (descr ""))
 	(lib (name "AS7058") (type "KiCad") (uri "${KIPRJMOD}/AS7058.pretty") (options "") (descr ""))
+	(lib (name "SFH7018") (type "KiCad") (uri "${KIPRJMOD}/SFH7018.pretty") (options "") (descr ""))
+	(lib (name "SFH7018") (type "KiCad") (uri "${KIPRJMOD}/SFH7018.pretty/SFH7018.pretty") (options "") (descr ""))
 )
