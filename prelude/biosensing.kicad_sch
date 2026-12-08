@@ -6,7 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Photoplethysmography + SpO2 + ECG + BioZ Integrated Sensing")
-		(date "2026-12-01")
+		(date "2026-12-06")
+		(rev "A")
 		(comment 2 "AS7058")
 		(comment 3 "PROTOTYPE")
 	)
@@ -7168,7 +7169,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SFH7018"
+		(property "Value" "SFH7018B"
 			(at 168.91 114.935 0)
 			(show_name no)
 			(do_not_autoplace no)
