@@ -637,7 +637,7 @@
         "uuid": "35188356-85a2-4e60-94e8-7687e84b6ee8"
       }
     ],
-    "used_designators": "U11-12,#PWR27-31,#PWR39-40,L2,L8-10,C26,C75,C82-88,FB2,R25",
+    "used_designators": "U11-12",
     "variants": []
   },
   "sheets": [

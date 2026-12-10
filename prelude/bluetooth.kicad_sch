@@ -4250,7 +4250,6 @@
 		)
 		(pin "6"
 			(uuid "b7fe2bae-3b37-4371-909c-550b1ed6c49e")
-			(alternate "UART0_TX")
 		)
 		(pin "7"
 			(uuid "587c94cc-2163-4584-9a74-39f5caba25e5")
@@ -4290,6 +4289,7 @@
 		)
 		(pin "6"
 			(uuid "5cbc3074-f13c-4cd7-989d-872f63a36a42")
+			(alternate "UART0_TX")
 		)
 		(pin "12"
 			(uuid "bd9cd3e1-30cb-4d95-8daf-5a68350626de")
