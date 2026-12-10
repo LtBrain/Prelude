@@ -3509,7 +3509,7 @@
 	)
 	(global_label "PWR_SDA"
 		(shape bidirectional)
-		(at 116.84 135.255 180)
+		(at 116.84 137.795 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3519,7 +3519,7 @@
 		)
 		(uuid "2e20ff46-b8c2-4835-9cf1-71b46d58be49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.2164 135.255 0)
+			(at 104.2164 137.795 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3605,7 @@
 	)
 	(global_label "PWR_SCL"
 		(shape bidirectional)
-		(at 116.84 137.795 180)
+		(at 116.84 135.255 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3615,7 +3615,7 @@
 		)
 		(uuid "82b34b4b-b71b-4921-82aa-f4aa916183e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.2164 137.795 0)
+			(at 104.2164 135.255 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

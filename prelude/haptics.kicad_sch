@@ -1130,7 +1130,7 @@
 		)
 		(uuid "f40cf687-8884-46cc-868c-243441f3a557")
 	)
-	(hierarchical_label "LSM6_EN"
+	(hierarchical_label "DRV2605L_EN"
 		(shape input)
 		(at 125.095 111.76 180)
 		(effects
@@ -1141,7 +1141,7 @@
 		)
 		(uuid "0e3326d6-2be0-4f63-9ad4-509647b8faa0")
 	)
-	(hierarchical_label "LSM6_SDA"
+	(hierarchical_label "DRV2605L_SDA"
 		(shape bidirectional)
 		(at 125.095 101.6 180)
 		(effects
@@ -1152,7 +1152,7 @@
 		)
 		(uuid "0e46ee8f-cf2a-4b74-bc08-5e7f2123b659")
 	)
-	(hierarchical_label "LSM6_SCL"
+	(hierarchical_label "DRV2605L_SCL"
 		(shape bidirectional)
 		(at 125.095 104.14 180)
 		(effects
