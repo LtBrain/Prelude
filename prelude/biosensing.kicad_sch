@@ -1786,29 +1786,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0.762 -2.032 0)
+			(property "Reference" "D12"
+				(at -0.635 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.016 1.016)
 					)
-					(justify left)
+					(justify right)
 				)
 			)
-			(property "Value" "VEMD8080"
-				(at 0.762 -3.556 0)
+			(property "Value" "VEMD8081"
+				(at -0.635 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.016 1.016)
 					)
-					(justify left)
+					(justify right)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "VEMD8080:VEMD8081"
 				(at 1.27 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1923,6 +1923,63 @@
 					)
 				)
 				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at 0 -2.54 90)
 					(length 1.778)
 					(name "A"
@@ -1932,7 +1989,345 @@
 							)
 						)
 					)
+					(number "5"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "VEMD8080_1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D9"
+				(at -0.635 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "VEMD8081"
+				(at -0.635 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "VEMD8080:VEMD8081"
+				(at 1.27 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/84565/vemd8080.pdf"
+				(at 1.27 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 1.27 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VEMD8080_1_0_1"
+				(polyline
+					(pts
+						(xy -1.016 0.762) (xy 1.016 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -0.762) (xy 0 0.762) (xy 1.016 -0.762) (xy -1.016 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.016) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.508) (xy 0.762 0) (xy 1.016 0) (xy 0.762 0) (xy 0.762 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 0) (xy 1.27 -0.508) (xy 1.524 -0.508) (xy 1.27 -0.508) (xy 1.27 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VEMD8080_1_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
 					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.778)
+					(hide yes)
+					(name "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 0 0)
@@ -6857,7 +7252,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "VEMD8081:VEMD8081"
 			(at 167.005 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6895,6 +7290,24 @@
 		)
 		(pin "2"
 			(uuid "563b8dcd-912f-4ca6-83b2-598e86f37c4b")
+		)
+		(pin "3"
+			(uuid "b2dd672f-2324-4ad1-90d9-4079ee32bf69")
+		)
+		(pin "5"
+			(uuid "8a8e1af3-9198-47bc-a506-6d23877c2f06")
+		)
+		(pin "6"
+			(uuid "4516245c-e0b0-4e78-b2af-adc5f624d9b3")
+		)
+		(pin "4"
+			(uuid "6926f9e8-e14a-4bcf-83c5-55e63ff19b29")
+		)
+		(pin "8"
+			(uuid "3e29a7d5-c34c-47ec-ac8d-a2936f85be88")
+		)
+		(pin "7"
+			(uuid "2f56809c-3f2d-4ce1-9d8b-2a6a5ab943de")
 		)
 		(instances
 			(project "prelude"
@@ -6985,6 +7398,7 @@
 		)
 	)
 	(symbol
+		(lib_name "VEMD8080_1")
 		(lib_id "VEMD8080:VEMD8080")
 		(at 164.465 92.71 0)
 		(mirror y)
@@ -7019,7 +7433,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "VEMD8081:VEMD8081"
 			(at 163.195 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7057,6 +7471,24 @@
 		)
 		(pin "2"
 			(uuid "1b1b586a-a213-4996-84da-34bdfe7fd033")
+		)
+		(pin "8"
+			(uuid "88fcac35-d071-417f-a52c-3bfb7303f724")
+		)
+		(pin "5"
+			(uuid "6d49e965-3656-4aa8-acc8-80570f2f45e1")
+		)
+		(pin "6"
+			(uuid "e645d52f-74c6-4867-a21f-0c7cd7ce32ee")
+		)
+		(pin "3"
+			(uuid "68fa5f90-aa2d-4538-a07f-b8422542a91c")
+		)
+		(pin "7"
+			(uuid "f473f5e1-2096-47e5-9076-541883b95bfd")
+		)
+		(pin "4"
+			(uuid "3ff85de9-6b32-4e1f-a2fe-55e903d9da30")
 		)
 		(instances
 			(project "prelude"

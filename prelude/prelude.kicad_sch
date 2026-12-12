@@ -218,52 +218,6 @@
 		)
 	)
 	(sheet
-		(at 74.295 52.07)
-		(size 25.4 31.115)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 255 194 1)
-		)
-		(uuid "aef6f1a8-9197-4d44-b8f7-199da5f17931")
-		(property "Sheetname" "Optical AFE"
-			(at 74.295 51.3584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "optics.kicad_sch"
-			(at 74.295 83.7696 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "prelude"
-				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 118.745 52.07)
 		(size 50.8 107.315)
 		(exclude_from_sim no)

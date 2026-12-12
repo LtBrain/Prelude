@@ -4250,6 +4250,7 @@
 		)
 		(pin "6"
 			(uuid "b7fe2bae-3b37-4371-909c-550b1ed6c49e")
+			(alternate "UART0_TX")
 		)
 		(pin "7"
 			(uuid "587c94cc-2163-4584-9a74-39f5caba25e5")
@@ -4289,7 +4290,6 @@
 		)
 		(pin "6"
 			(uuid "5cbc3074-f13c-4cd7-989d-872f63a36a42")
-			(alternate "UART0_TX")
 		)
 		(pin "12"
 			(uuid "bd9cd3e1-30cb-4d95-8daf-5a68350626de")
@@ -5601,7 +5601,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "d056ea56-82c0-4e5c-b2fe-53a5d4cbf7d9")
-		(property "Reference" "MIFA"
+		(property "Reference" "MIFA1"
 			(at 191.135 93.345 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5666,7 +5666,7 @@
 		(instances
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/e9306a71-1e91-40df-9617-85eb900355cf"
-					(reference "MIFA")
+					(reference "MIFA1")
 					(unit 1)
 				)
 			)

@@ -637,7 +637,7 @@
         "uuid": "35188356-85a2-4e60-94e8-7687e84b6ee8"
       }
     ],
-    "used_designators": "U11-12",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -664,10 +664,6 @@
     [
       "e9306a71-1e91-40df-9617-85eb900355cf",
       "BLE"
-    ],
-    [
-      "aef6f1a8-9197-4d44-b8f7-199da5f17931",
-      "Optical AFE"
     ],
     [
       "71bbfac8-c558-479c-a5e2-ac3b4317cfd1",
