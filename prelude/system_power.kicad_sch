@@ -2362,6 +2362,12 @@
 		(uuid "3d8a7439-2978-4642-9475-3cf9bfc7eeab")
 	)
 	(junction
+		(at 100.965 142.875)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "480e9296-8c3b-4f71-80e9-2b9f2f6dcaca")
+	)
+	(junction
 		(at 186.69 127.635)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2450,12 +2456,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6beaa6b-8557-48d0-85c4-eb4cec3cbfd2")
-	)
-	(junction
-		(at 100.965 142.875)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8adf7e1-0c53-4a0d-b19b-bb86f6a2b151")
 	)
 	(junction
 		(at 191.135 135.255)
@@ -3682,7 +3682,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(property "Footprint" "NetTies:NetTie-2_SMD0.25mm"
 			(at 175.895 102.235 0)
 			(hide yes)
 			(show_name no)
@@ -4397,7 +4397,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(property "Footprint" "NetTies:NetTie-2_SMD0.25mm"
 			(at 175.895 117.475 0)
 			(hide yes)
 			(show_name no)
@@ -5341,8 +5341,8 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "5b75e3a5-e5ea-4f2b-b18e-7065899bc838")
@@ -5995,8 +5995,8 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "89b4d49f-5cc7-48a1-9ae8-82e3ea257c79")
@@ -6963,8 +6963,8 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "d433d108-19ac-481e-9cf7-beac1c9e35e3")
@@ -7283,86 +7283,6 @@
 			(project "prelude"
 				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
 					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDDA")
-		(at 100.965 142.875 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d848241b-4daf-41a8-bf82-d519a95b970a")
-		(property "Reference" "#PWR0101"
-			(at 104.775 142.875 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDDIO"
-			(at 94.615 142.875 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.965 142.875 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.965 142.875 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDDA\""
-			(at 100.965 142.875 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3b60b5f-a8af-4cae-9c0c-8ed32b02dead")
-		)
-		(instances
-			(project "prelude"
-				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
-					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -7758,6 +7678,86 @@
 			(project "prelude"
 				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V8")
+		(at 100.965 142.875 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f87c4567-34b7-4fce-8f1b-f853b5ac7ce7")
+		(property "Reference" "#PWR0101"
+			(at 104.775 142.875 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 95.25 142.875 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.965 142.875 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.965 142.875 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V8\""
+			(at 100.965 142.875 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8b96434-e5c1-4d89-9edb-182041950533")
+		)
+		(instances
+			(project "prelude"
+				(path "/35188356-85a2-4e60-94e8-7687e84b6ee8"
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
