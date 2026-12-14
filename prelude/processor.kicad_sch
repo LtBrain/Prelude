@@ -168,6 +168,253 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Crystal_GND24_Small"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y1"
+				(at -1.27 -3.175 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.017 1.017)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "32mHz"
+				(at 0.6351 -3.175 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.017 1.017)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -10.16 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 1.905) (xy 1.27 1.905) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.762) (xy -1.27 0.762)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 -1.905) (xy 1.27 -1.905) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 -1.524)
+					(end 0.762 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.762) (xy 1.27 0.762)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Crystal_Small"
 			(pin_numbers
 				(hide yes)
@@ -2425,7 +2672,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 86.36) (xy 123.19 86.995)
+			(xy 123.825 86.36) (xy 123.825 86.995)
 		)
 		(stroke
 			(width 0)
@@ -2452,6 +2699,16 @@
 			(type default)
 		)
 		(uuid "10b9be3e-c75f-407b-b780-69d54dde2271")
+	)
+	(wire
+		(pts
+			(xy 121.285 89.535) (xy 121.285 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13fb1d29-6fc5-4ab1-a79c-82f80a49bff8")
 	)
 	(wire
 		(pts
@@ -2525,7 +2782,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 101.6) (xy 123.19 101.6)
+			(xy 125.73 101.6) (xy 123.825 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2585,7 +2842,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 95.25) (xy 123.19 95.885)
+			(xy 123.825 95.25) (xy 123.825 95.885)
 		)
 		(stroke
 			(width 0)
@@ -2795,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 95.25) (xy 123.19 95.25)
+			(xy 125.73 95.25) (xy 123.825 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2855,7 +3112,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 101.6) (xy 123.19 100.965)
+			(xy 123.825 101.6) (xy 123.825 100.965)
 		)
 		(stroke
 			(width 0)
@@ -2955,7 +3212,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 92.71) (xy 125.73 92.71)
+			(xy 123.825 92.71) (xy 125.73 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3065,7 +3322,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 86.36) (xy 125.73 86.36)
+			(xy 123.825 86.36) (xy 125.73 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3265,7 +3522,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 92.71) (xy 123.19 92.075)
+			(xy 123.825 92.71) (xy 123.825 92.075)
 		)
 		(stroke
 			(width 0)
@@ -4235,7 +4492,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal_Small")
-		(at 123.19 98.425 270)
+		(at 123.825 98.425 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4246,7 +4503,7 @@
 		(dnp no)
 		(uuid "2a178c7c-dd62-4936-a520-72554288da7e")
 		(property "Reference" "Y5"
-			(at 121.285 97.79 90)
+			(at 121.92 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4257,7 +4514,7 @@
 			)
 		)
 		(property "Value" "32.678kHz"
-			(at 121.285 99.695 90)
+			(at 121.92 99.695 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4268,7 +4525,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
-			(at 123.19 98.425 0)
+			(at 123.825 98.425 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4279,7 +4536,7 @@
 			)
 		)
 		(property "Datasheet" "Q13FC13500004"
-			(at 123.19 98.425 0)
+			(at 123.825 98.425 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4290,7 +4547,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal, small symbol"
-			(at 123.19 98.425 0)
+			(at 123.825 98.425 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4310,6 +4567,116 @@
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
 					(reference "Y5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Crystal_GND24_Small")
+		(at 123.825 89.535 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ea1bbcd-601f-4523-a249-95967913aa4c")
+		(property "Reference" "Y1"
+			(at 120.65 90.805 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.017 1.017)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "32mHz"
+			(at 120.65 88.8999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.017 1.017)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+			(at 123.825 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.825 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Four pin crystal, GND on pins 2 and 4, small symbol"
+			(at 123.825 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+			(at 113.665 89.535 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+			(at 111.125 89.535 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cfdbbf16-f211-4dd3-a8e6-49f37835782d")
+		)
+		(pin "1"
+			(uuid "f660f429-5db2-4f08-93a4-71de87d87586")
+		)
+		(pin "3"
+			(uuid "06b14640-06ad-4610-8ad6-c0bfbc48f7f4")
+		)
+		(pin "4"
+			(uuid "210d908d-a928-4219-9f79-8343c17db454")
+		)
+		(instances
+			(project "prelude"
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -5096,88 +5463,6 @@
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
 					(reference "FB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Crystal_Small")
-		(at 123.19 89.535 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e2b70b1-4166-49be-b82e-3e6377d8e8b0")
-		(property "Reference" "Y6"
-			(at 121.285 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.017 1.017)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "32mHz"
-			(at 121.285 90.805 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.017 1.017)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
-			(at 123.19 89.535 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "Q13FC13500004"
-			(at 123.19 89.535 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Two pin crystal, small symbol"
-			(at 123.19 89.535 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1786505f-fe25-4800-b35a-ca992b30f87e")
-		)
-		(pin "2"
-			(uuid "bb8d412b-7c79-4d58-b8d7-17307990bc3e")
-		)
-		(instances
-			(project "prelude"
-				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
-					(reference "Y6")
 					(unit 1)
 				)
 			)
@@ -6048,6 +6333,83 @@
 			(project "prelude"
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
 					(reference "C88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.285 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6d38a49-575c-419f-a769-6df9b4e73ffe")
+		(property "Reference" "#PWR041"
+			(at 121.285 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.285 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.017 1.017)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.285 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.285 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.285 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c7dade8-7c0f-415a-99c6-67d05e0b68e8")
+		)
+		(instances
+			(project "prelude"
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
