@@ -5053,7 +5053,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 180.467 85.725 90)
 			(hide yes)
 			(show_name no)
@@ -6240,7 +6240,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 165.735 79.375 0)
 			(hide yes)
 			(show_name no)
