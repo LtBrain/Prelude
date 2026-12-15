@@ -1,0 +1,149 @@
+(footprint "L_0201_0603Metric_IPC_C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+	(tags "inductor")
+	(property "Reference" "L2"
+		(at 0 -1.05 0)
+		(layer "F.SilkS")
+		(uuid "219eefc6-9ee6-436c-96ba-b9e57781d149")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2.7nH"
+		(at 0 1.05 0)
+		(layer "F.Fab")
+		(uuid "160fb88f-929d-4b07-9c11-b67d7789d9de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25f9b813-bc93-41ac-88e6-a2fb91f090e1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Inductor, small symbol"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2126adb1-d860-4a98-ad8b-e6be219a92f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "74017b6e-5b8b-4aaa-9284-3f14c6e77371")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+	(sheetname "/Processor/")
+	(sheetfile "processor.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.55 -0.28)
+		(end 0.55 0.28)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7ef41fca-1a99-43af-a441-5b2ad9b1960c")
+	)
+	(fp_poly
+		(pts
+			(xy -0.3 -0.13) (xy 0.3 -0.13) (xy 0.3 0.13) (xy -0.3 0.13)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c824a2d4-6f49-4762-8cc6-2a2fabe89a85")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.680001 0)
+		(layer "F.Fab")
+		(uuid "49cc9a71-da49-4b96-b510-97f57cbfee40")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.275 0)
+		(size 0.35 0.36)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 0.5)
+			(best_width_ratio 0.75)
+			(max_width 0.8)
+			(curved_edges yes)
+			(filter_ratio 0.8)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "f64bff13-8f8e-4c23-8fa1-acb5483f18e6")
+	)
+	(pad "2" smd rect
+		(at 0.275 0)
+		(size 0.36 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(teardrops
+			(best_length_ratio 0.5)
+			(max_length 0.5)
+			(best_width_ratio 0.75)
+			(max_width 0.8)
+			(curved_edges yes)
+			(filter_ratio 0.8)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "47c67af7-b599-45b2-a581-fbc6830655ae")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0201_0603Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

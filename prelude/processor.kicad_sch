@@ -4202,7 +4202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 176.53 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4675,6 +4675,10 @@
 		)
 		(instances
 			(project "prelude"
+				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/71bbfac8-c558-479c-a5e2-ac3b4317cfd1"
+					(reference "Y1")
+					(unit 1)
+				)
 				(path "/c69bd9b6-903a-4db4-afc9-ea899cd8594b/d4b7f98a-7fb2-45f0-8dbc-705fc1dc257a"
 					(reference "Y1")
 					(unit 1)
@@ -5183,7 +5187,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 187.96 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5583,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 180.34 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -5739,7 +5743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 191.77 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5972,7 +5976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 184.15 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6290,7 +6294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "prelude:L_0201_0603Metric_IPC_C"
 			(at 195.58 104.775 0)
 			(hide yes)
 			(show_name no)

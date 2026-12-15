@@ -5,4 +5,5 @@
 	(lib (name "VEMD8081") (type "KiCad") (uri "${KIPRJMOD}/VEMD8081.pretty/VEMD8081.pretty") (options "") (descr ""))
 	(lib (name "VEMD8081") (type "KiCad") (uri "${KIPRJMOD}/VEMD8081.pretty") (options "") (descr ""))
 	(lib (name "NetTies") (type "KiCad") (uri "${KIPRJMOD}/NetTies.pretty") (options "") (descr ""))
+	(lib (name "prelude") (type "KiCad") (uri "C:/Users/brian/OneDrive/Documents/GitHub/Prelude/prelude.pretty") (options "") (descr ""))
 )
